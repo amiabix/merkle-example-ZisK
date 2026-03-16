@@ -1,0 +1,11 @@
+[package]
+name = "guest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ziskos = { workspace = true }
+merkle-lib = { path = "../lib" }
+sha2 = { workspace = true }
+serde = { workspace = true }
+getrandom = { version = "0.2", default-features = false }
